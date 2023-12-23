@@ -1,3 +1,3 @@
 # * [Home]()
-##    * [HomePage]()
-##    * [SettingsPage]()
+##    [HomePage]()
+##    [SettingsPage]()
