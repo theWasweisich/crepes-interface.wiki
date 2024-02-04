@@ -4,7 +4,7 @@
 
 ## 1
 - Dieser Link führt zu der aktuellen Seite
-- Dieser Link führt zu den [Einstellungen]()
+- Dieser Link führt zu den [Einstellungen](https://github.com/theWasweisich/crepes-interface/wiki/Einstellungen)
 - Als letztes findet sich die aktuelle Uhrzeit
 
 ## 2
