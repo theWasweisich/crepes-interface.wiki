@@ -1,1 +1,0 @@
-![](https://github.com/theWasweisich/crepes-interface/blob/master/docs/assets/1.png)
